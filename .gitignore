@@ -1,0 +1,17 @@
+# ─── NUNCA versionar ───
+# Backups do sistema: contêm TODOS os dados, inclusive as senhas de clientes
+# em texto puro. Jamais devem ir para o GitHub (nem em repositório privado).
+ContabilVarejo_backup_*.json
+*.backup.json
+
+# Arquivos temporários / de diagnóstico
+_diag_*
+*.tmp
+
+# Lixo de sistema operacional / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
